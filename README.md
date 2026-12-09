@@ -51,4 +51,5 @@ Colors and sizes are in the source.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+GPL-3.0, so copies and changes you share must stay open under the same license.
+See [LICENSE](LICENSE). Early copies fetched while Bofi was MIT-licensed stay MIT.
